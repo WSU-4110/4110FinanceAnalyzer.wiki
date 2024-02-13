@@ -6,7 +6,7 @@ Feb/13
 -person B
 -person c
 
-# what ddo you plan to do?
+# what do you plan to do???
 
 -person A
 -person B
