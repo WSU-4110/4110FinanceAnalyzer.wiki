@@ -1,7 +1,7 @@
 Welcome to the 4110FinanceAnalyzer wiki!
 Feb/13
 
-#what did you do since last meeting?
+# what did you do since last meeting?
 -person A
 -person B
 -person c
