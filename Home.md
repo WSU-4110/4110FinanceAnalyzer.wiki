@@ -1,20 +1,29 @@
 Welcome to the 4110FinanceAnalyzer wiki!
-Feb/13
+Feb/15  attendence: 
 
 # what did you do since last meeting?
--person A
--person B
--person c
+-Fen Zhang. calendar
+-Khaled saif : home layout
+-Jordan Kue: First page, login page
+-Devin Barr: bills page
+-Kerry Zheng: database setup
+-Maarij Razzaq:
 
 # what do you plan to do???
 
--person A
--person B
--person c
+-Fen Zhang:
+-Khaled saif : 
+-Jordan Kue:
+-Devin Barr:
+-Kerry Zheng:
+-Maarij Razzaq:
 
 
 # any issues
 
--person A
--person B
--person c
+-Fen Zhang:
+-Khaled saif : 
+-Jordan Kue:
+-Devin Barr:
+-Kerry Zheng:
+-Maarij Razzaq:
