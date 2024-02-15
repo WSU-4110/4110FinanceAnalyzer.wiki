@@ -12,11 +12,11 @@ Feb/15  attendence: all here except Kerry zheng
 # what do you plan to do???
 
 -Fen Zhang:
--Khaled saif : 
--Jordan Kue:
--Devin Barr:
--Kerry Zheng:
--Maarij Razzaq:
+-Khaled saif : working on homepage layout
+-Jordan Kue: working on login page
+-Devin Barr:  pills page
+-Kerry Zheng:  database
+-Maarij Razzaq:database reports
 
 
 # any issues
