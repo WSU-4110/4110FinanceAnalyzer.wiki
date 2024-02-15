@@ -1,5 +1,5 @@
 Welcome to the 4110FinanceAnalyzer wiki!
-Feb/15  attendence: 
+Feb/15  attendence: all here except Kerry zheng
 
 # what did you do since last meeting?
 -Fen Zhang. calendar
