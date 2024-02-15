@@ -7,7 +7,7 @@ Feb/15  attendence:
 -Jordan Kue: First page, login page
 -Devin Barr: bills page
 -Kerry Zheng: database setup
--Maarij Razzaq:
+-Maarij Razzaq: database reports
 
 # what do you plan to do???
 
