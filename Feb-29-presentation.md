@@ -24,6 +24,6 @@ Feb/29 Attendance: all here except Devin
 -Fen Zhang:
 -Khaled Saif: 
 -Jordan Kue:
--Devin Barr:
+-Devin Barr: Ran into a couple issues addind bills and displaying the upcoming bills. Need to use the database to solve this.
 -Kerry Zheng:
 -Maarij Razzaq:
