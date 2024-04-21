@@ -17,5 +17,5 @@ Welcome to the 4110FinanceAnalyzer wiki! Mar/18  1pm attendance: Kerry, Maarij. 
 - Maarij Razzaq:setting
 
 # any issues
-Integrate all the code and make it work.
-gather the data
+- Integrate all the code and make it work.
+- gather the data
