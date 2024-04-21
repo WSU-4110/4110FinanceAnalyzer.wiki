@@ -63,8 +63,8 @@ Kerry - maintain the server and provide help
 
 # Sprint retrospective meeting minutes<br>
 
-02/22/2024<br>
-     Everyone finished their task on time<br>
+02/29/2024<br>
+     -Everyone should finish their task on time<br>
 03/21/2024<br>
      -Need to Finish tasks on time<br>
 04/11/2024<br>
